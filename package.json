@@ -1,0 +1,9 @@
+{
+  "name": "cross-border-trace",
+  "version": "1.0.0",
+  "description": "跨境商品溯源区块链系统",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  }
+}
